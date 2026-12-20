@@ -2,3 +2,5 @@
 * text=auto
 *.uasset filter=lfs diff=lfs merge=lfs -text
 *.umap filter=lfs diff=lfs merge=lfs -text
+*.pdb filter=lfs diff=lfs merge=lfs -text
+Builds/Windows/CA2Project/Content/Paks/CA2Project-Windows.ucas filter=lfs diff=lfs merge=lfs -text
